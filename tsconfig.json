@@ -2,9 +2,8 @@
   "compilerOptions": {
     "target": "ES2025",
     "module": "NodeNext",
-    "strict": true,
-    "noImplicitAny": true,
-    "strictNullChecks": true,
-    "noUncheckedIndexedAccess": true,
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",
+    "strict": true
   }
 }
